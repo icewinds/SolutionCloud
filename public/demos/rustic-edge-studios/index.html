@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Rustic Edge Studios | Custom Carpentry and Handcrafted Wood</title>
+<meta name="description" content="Custom carpentry and handcrafted wooden creations by Reagan. Send a picture, a sketch or an idea and we build it. WhatsApp 079 243 2253.">
+<meta name="theme-color" content="#100d0b">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caveat:wght@600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* UI/UX Pro Max design system: closest product match "Brewery/Winery" (craft, heritage).
+   Pattern: Storytelling + Hero-Centric. Style: warm analog craft, wood textures, no glass, no neubrutalism.
+   Colours: brand black, white and red (#d7261e) from the flyer logo, with timber tones (#8a5a33, #c79a6b) and sawdust cream.
+   Type: "Bold Statement" pairing, Bebas Neue + Source Sans 3, with Caveat as the logo's hand-script accent.
+   Layout: workshop hero with logo badge, sawdust-paper story, timber card grid, plank process, order-tag project planner. */
+:root{
+  --black:#100d0b;--char:#1a1512;--char2:#241d18;--red:#d7261e;--red-hi:#ef3a2f;
+  --timber:#8a5a33;--oak:#c79a6b;--pine:#e6c79c;--cream:#f5ede1;--paper:#fbf6ee;
+  --ink:#1d1611;--muted:#6b5b4d;--muted-dk:#b7a896;--ease:cubic-bezier(.22,.8,.24,1)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.65 "Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--red-hi);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;line-height:.95;margin:0;letter-spacing:.02em}
+.script{font-family:Caveat,cursive;font-weight:700;letter-spacing:0;text-transform:none}
+.wrap{max-width:74rem;margin:0 auto;padding:0 20px}
+.demo{background:#000;color:#bfb2a4;font-size:12px;padding:6px 12px;text-align:center}.demo a{color:#fff}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--red)}
+.kicker::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px rgba(215,38,30,.18)}
+
+/* header */
+header{position:sticky;top:0;z-index:40;background:rgba(16,13,11,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{width:46px;height:46px}
+.brand b{font-family:"Bebas Neue";font-weight:400;font-size:24px;letter-spacing:.06em;line-height:1}
+.brand b span{color:var(--red-hi)}
+.links{display:flex;gap:26px;font-size:15px;font-weight:600}
+.links a{text-decoration:none;color:#e9dfd3;transition:color .2s}
+.links a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;border:0;font:700 16px/1 "Source Sans 3",sans-serif;text-decoration:none;cursor:pointer;transition:transform .25s var(--ease),background .2s,box-shadow .25s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 10px 24px -10px rgba(215,38,30,.8)}
+.btn-red:hover{background:var(--red-hi);transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.35)}
+.btn-ghost:hover{box-shadow:inset 0 0 0 2px #fff}
+.nav .btn{min-height:42px;padding:0 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;background:var(--black);color:#fff;overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:url("https://images.unsplash.com/photo-1426927308491-6380b6a9936f?w=1800&q=70") center/cover}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,rgba(16,13,11,.97) 0%,rgba(16,13,11,.9) 45%,rgba(40,22,12,.7) 100%)}
+.hero-in{display:grid;grid-template-columns:1.25fr .9fr;gap:40px;align-items:center;padding:84px 20px 96px}
+.hero h1{font-size:clamp(56px,8.6vw,118px)}
+.hero h1 span{display:block}
+.hero h1 .r{color:var(--red-hi)}
+.hero .script{display:block;font-size:clamp(28px,3.4vw,40px);color:var(--pine);margin:18px 0 10px}
+.hero p.lead{max-width:34rem;color:#d9cdbf;font-size:18px;margin:0 0 30px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.badge-wrap{position:relative;justify-self:center;width:min(380px,82vw);aspect-ratio:1}
+.badge-wrap .ring{position:absolute;inset:-6%;border-radius:50%;background:repeating-radial-gradient(circle at 50% 50%,rgba(199,154,107,.16) 0 2px,transparent 2px 13px);animation:spin 80s linear infinite}
+.badge-wrap img{position:relative;width:100%;height:100%;filter:drop-shadow(0 30px 50px rgba(0,0,0,.6))}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero-facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:34px;font-size:14px;color:var(--muted-dk);font-weight:600}
+.hero-facts span{display:inline-flex;align-items:center;gap:8px}
+.hero-facts svg{width:18px;height:18px;color:var(--oak)}
+
+/* story */
+.story{background:var(--paper);padding:100px 0;position:relative}
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.story h2{font-size:clamp(42px,5.4vw,70px);margin:14px 0 22px}
+.story h2 em{font-style:normal;color:var(--timber)}
+.story p{color:var(--muted);margin:0 0 16px;max-width:34rem}
+.story .big{font-size:21px;color:var(--ink);line-height:1.5}
+.inputs{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.inputs span{background:var(--cream);color:var(--ink);font-weight:700;font-size:15px;padding:10px 16px;border-radius:999px;display:inline-flex;gap:8px;align-items:center}
+.inputs svg{width:18px;height:18px;color:var(--red)}
+.photos{position:relative;min-height:470px}
+.photos figure{margin:0;position:absolute;background:#fff;padding:10px 10px 40px;border-radius:4px;box-shadow:0 22px 50px -22px rgba(40,24,12,.55)}
+.photos figure img{width:100%;height:100%;object-fit:cover;border-radius:2px}
+.photos figcaption{position:absolute;left:12px;right:12px;bottom:6px;font-family:Caveat,cursive;font-weight:700;font-size:22px;color:var(--ink)}
+.photos .p1{width:62%;height:400px;left:0;top:0;transform:rotate(-3deg)}
+.photos .p2{width:50%;height:290px;right:0;bottom:0;transform:rotate(4deg)}
+
+/* make */
+.make{background:var(--char);color:#fff;padding:100px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:44px;flex-wrap:wrap}
+.head h2{font-size:clamp(44px,5.6vw,74px);margin-top:12px}
+.head p{max-width:26rem;color:var(--muted-dk);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{position:relative;border-radius:18px;overflow:hidden;background:var(--char2);min-height:340px;display:flex;flex-direction:column;justify-content:flex-end;isolation:isolate}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .7s var(--ease)}
+.card::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(16,13,11,0) 30%,rgba(16,13,11,.92) 100%)}
+.card:hover img{transform:scale(1.06)}
+.card .body{padding:24px}
+.card h3{font-size:32px}
+.card p{margin:6px 0 0;color:#d6c9bb;font-size:15.5px}
+.card.feature{grid-column:span 2;background:linear-gradient(135deg,#3a2517,#5c3a22 60%,#7a4e2c);min-height:340px}
+.card.feature::after{background:repeating-linear-gradient(176deg,rgba(255,255,255,.035) 0 3px,transparent 3px 11px),radial-gradient(ellipse at 80% 40%,rgba(255,214,160,.18),transparent 60%)}
+.card.feature .body{display:grid;grid-template-columns:1fr 1.05fr;gap:20px;align-items:center;height:100%;padding:30px}
+.card.feature svg.lounger{width:100%;height:auto;color:var(--pine)}
+.tag{display:inline-block;background:var(--red);color:#fff;font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:5px 10px;border-radius:6px;margin-bottom:12px}
+.card.idea{background:var(--red);justify-content:center;grid-column:1/-1;min-height:0}
+.card.idea .body{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 40px;padding:34px}
+.card.idea .body>div{max-width:40rem}
+.card.idea::after{display:none}
+.card.idea h3{font-size:40px}
+.card.idea p{color:#ffe1dc}
+.card.idea a.btn-light{background:#fff;color:var(--ink)}
+.card.idea a svg{width:18px;height:18px;transition:transform .25s var(--ease)}
+.card.idea a:hover svg{transform:translateX(4px)}
+
+/* process */
+.process{background:var(--cream);padding:100px 0}
+.process h2{font-size:clamp(44px,5.6vw,74px);margin:12px 0 50px}
+.plank{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.plank::before{content:"";position:absolute;left:4%;right:4%;top:34px;height:14px;border-radius:7px;background:linear-gradient(180deg,var(--oak),var(--timber));box-shadow:inset 0 -3px 0 rgba(0,0,0,.15)}
+.step{position:relative;text-align:left}
+.knot{width:82px;height:82px;border-radius:50%;display:grid;place-items:center;margin-bottom:20px;background:repeating-radial-gradient(circle,var(--pine) 0 3px,var(--oak) 3px 6px);box-shadow:0 0 0 6px var(--cream),0 12px 24px -10px rgba(60,30,10,.6);font-family:"Bebas Neue";font-size:34px;color:var(--ink)}
+.knot span{background:var(--paper);width:46px;height:46px;border-radius:50%;display:grid;place-items:center}
+.step:last-child .knot span{background:var(--red);color:#fff}
+.step h3{font-size:28px;margin-bottom:8px}
+.step p{margin:0;color:var(--muted);font-size:16px}
+
+/* planner */
+.plan{background:var(--black);color:#fff;padding:100px 0;position:relative;overflow:hidden}
+.plan::before{content:"";position:absolute;right:-220px;top:-220px;width:620px;height:620px;border-radius:50%;background:repeating-radial-gradient(circle,rgba(199,154,107,.08) 0 2px,transparent 2px 16px)}
+.plan-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:start}
+.plan h2{font-size:clamp(44px,5.6vw,74px);margin:12px 0 14px}
+.plan .intro{color:var(--muted-dk);margin:0 0 34px;max-width:34rem}
+fieldset{border:0;padding:0;margin:0 0 26px;min-width:0}
+legend{font-weight:700;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--pine);margin-bottom:12px;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.chip label{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:0 16px;border-radius:999px;background:var(--char2);color:#e9dfd3;font-weight:600;font-size:15.5px;cursor:pointer;transition:background .2s,color .2s,box-shadow .2s}
+.chip input:checked+label{background:#fff;color:var(--ink);box-shadow:0 0 0 2px var(--red)}
+.chip input:focus-visible+label{outline:3px solid var(--red-hi);outline-offset:3px}
+.sw{width:18px;height:18px;border-radius:50%;flex:none;box-shadow:inset 0 0 0 1px rgba(0,0,0,.2)}
+.field{display:grid;gap:8px;margin-bottom:18px}
+.field label{font-weight:700;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--pine)}
+.field input,.field textarea{width:100%;background:var(--char2);border:1px solid #3a3029;color:#fff;border-radius:12px;padding:13px 15px;font:400 16px/1.5 "Source Sans 3",sans-serif}
+.field textarea{min-height:96px;resize:vertical}
+.field input::placeholder,.field textarea::placeholder{color:#8f8172}
+.tagcard{position:sticky;top:96px;background:var(--pine);color:var(--ink);border-radius:18px 18px 18px 18px;padding:34px 28px 28px;box-shadow:0 40px 70px -30px rgba(0,0,0,.8);background-image:repeating-linear-gradient(178deg,rgba(138,90,51,.09) 0 2px,transparent 2px 9px),linear-gradient(160deg,#ecd2ad,#d8b384)}
+.tagcard::before{content:"";position:absolute;top:16px;left:50%;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:var(--black);box-shadow:0 0 0 5px rgba(255,255,255,.45)}
+.tagcard .t-top{display:flex;justify-content:space-between;align-items:center;margin:14px 0 18px}
+.tagcard .t-top img{width:58px;height:58px}
+.tagcard .t-top b{font-family:"Bebas Neue";font-weight:400;font-size:28px;letter-spacing:.04em}
+.tagcard dl{margin:0;display:grid;gap:12px}
+.tagcard dl div{display:grid;grid-template-columns:96px 1fr;gap:10px;align-items:baseline}
+.tagcard dt{font-weight:700;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#6a4423}
+.tagcard dd{margin:0;font-family:Caveat,cursive;font-weight:700;font-size:25px;line-height:1.1;word-break:break-word}
+.tagcard .btn{width:100%;margin-top:24px}
+.tagcard small{display:block;text-align:center;margin-top:10px;color:#6a4423;font-size:13.5px}
+
+/* reagan */
+.maker{background:var(--paper);padding:100px 0}
+.maker-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:center}
+.maker-photo{position:relative}
+.maker-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:30% 50%;border-radius:200px 200px 18px 18px}
+.maker-photo .stamp{position:absolute;right:-18px;bottom:-18px;width:120px;height:120px;filter:drop-shadow(0 14px 24px rgba(0,0,0,.4))}
+.maker h2{font-size:clamp(44px,5.6vw,74px);margin:12px 0 22px}
+.maker p{color:var(--muted);margin:0 0 16px;max-width:36rem}
+.vals{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+.vals div{background:var(--cream);border-radius:14px;padding:18px}
+.vals b{display:block;font-family:"Bebas Neue";font-weight:400;font-size:26px;letter-spacing:.03em;color:var(--timber)}
+.vals span{font-size:15px;color:var(--muted)}
+
+/* closing */
+.close{background:var(--red);color:#fff;padding:90px 0;text-align:center;position:relative;overflow:hidden}
+.close::before{content:"";position:absolute;left:50%;top:50%;width:900px;height:900px;margin:-450px 0 0 -450px;border-radius:50%;background:repeating-radial-gradient(circle,rgba(255,255,255,.06) 0 2px,transparent 2px 18px)}
+.close .in{position:relative}
+.close h2{font-size:clamp(48px,7vw,96px)}
+.close .script{font-size:clamp(26px,3vw,36px);display:block;margin:10px 0 28px;color:#ffe1dc}
+.close .btn-light{background:#fff;color:var(--ink)}
+.close .btn-light:hover{transform:translateY(-2px)}
+.close .phone{display:block;margin-top:18px;font-weight:700;font-size:18px;text-decoration:none}
+footer{background:var(--black);color:var(--muted-dk);padding:40px 0;font-size:14.5px}
+.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+.foot .brand b{color:#fff}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}.badge-wrap .ring{animation:none}html{scroll-behavior:auto}}
+
+@media (max-width:960px){
+  .links{display:none}
+  .hero-in{grid-template-columns:1fr;padding:56px 20px 72px;gap:28px}
+  .badge-wrap{order:-1;width:min(240px,62vw)}
+  .story-grid,.maker-grid,.plan-grid{grid-template-columns:1fr;gap:44px}
+  .grid{grid-template-columns:1fr 1fr}
+  .card.feature{grid-column:span 2}
+  .plank{grid-template-columns:1fr 1fr;row-gap:36px}
+  .plank::before{display:none}
+  .tagcard{position:relative;top:0}
+}
+@media (max-width:620px){
+  body{font-size:16px}
+  .story,.make,.process,.plan,.maker{padding:72px 0}
+  .nav .btn span{display:none}
+  .nav .btn{padding:0 14px}
+  .brand b{font-size:21px}
+  .grid{grid-template-columns:1fr}
+  .card.feature{grid-column:auto}
+  .card.feature .body{grid-template-columns:1fr;padding:24px}
+  .card{min-height:300px}
+  .photos{min-height:380px}
+  .photos .p1{height:310px;width:70%}
+  .photos .p2{height:220px;width:56%}
+  .plank{grid-template-columns:1fr}
+  .vals{grid-template-columns:1fr}
+  .maker-photo .stamp{right:6px;width:96px;height:96px}
+  .tagcard dl div{grid-template-columns:84px 1fr}
+}
+</style>
+</head>
+<body>
+<div class="demo">Demo website prepared for Rustic Edge Studios by <a href="https://solutioncloud.tech/contact/">SolutionCloud</a>, not yet live</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Rustic Edge Studios home">
+      <img src="img/logo.png" alt="" width="46" height="46">
+      <b>Rustic <span>Edge</span> Studios</b>
+    </a>
+    <nav class="links" aria-label="Main">
+      <a href="#story">Our craft</a>
+      <a href="#make">What we make</a>
+      <a href="#process">How it works</a>
+      <a href="#plan">Plan a piece</a>
+      <a href="#maker">Meet Reagan</a>
+    </nav>
+    <a class="btn btn-red" href="https://wa.me/27792432253?text=Hi%20Reagan%2C%20I%20found%20Rustic%20Edge%20Studios%20online%20and%20have%20an%20idea%20for%20a%20piece." target="_blank" rel="noopener" aria-label="WhatsApp Reagan">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.5c-1.7 0-3.3-.5-4.7-1.3l-.3-.2-3.5.9.9-3.4-.2-.4C3.4 15.6 2.9 13.9 2.9 12 2.9 7 7 2.9 12 2.9S21.1 7 21.1 12 17 21.5 12 21.5zm0-20.5C5.9 1 1 5.9 1 12c0 1.9.5 3.8 1.5 5.5L1 23l5.6-1.5C8.2 22.5 10.1 23 12 23c6.1 0 11-4.9 11-11S18.1 1 12 1z"/></svg>
+      <span>WhatsApp</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <h1><span>Your design.</span><span class="r">Our craftsmanship.</span><span>Your creation.</span></h1>
+      <span class="script">Custom creations, crafted with passion.</span>
+      <p class="lead">Custom carpentry and handcrafted wooden pieces, made one at a time by hand. Bring a picture, a sketch or just an idea, and we will build it with you.</p>
+      <div class="cta-row">
+        <a class="btn btn-red" href="#plan">Plan your piece
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost" href="#make">See what we make</a>
+      </div>
+      <div class="hero-facts">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l9-9M14 4l6 6-3 3-6-6zM12.5 5.5L18.5 11.5"/></svg>Made by hand</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z"/></svg>Built to your design</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg>Every piece one of a kind</span>
+      </div>
+    </div>
+    <div class="badge-wrap" aria-hidden="true">
+      <div class="ring"></div>
+      <img src="img/logo.png" alt="">
+    </div>
+  </div>
+</section>
+
+<section class="story" id="story">
+  <div class="wrap story-grid">
+    <div class="rv">
+      <span class="kicker">Our craft</span>
+      <h2>Your ideas, <em>turned into wood</em> you can touch.</h2>
+      <p class="big">At Rustic Edge Studios we specialise in custom carpentry and handcrafted wooden creations, turning your ideas, designs and inspirations into reality.</p>
+      <p>Whether you have a picture, a sketch or a unique vision, we work to bring your creation as close to your desired design as possible. With passion, precision and carefully developed techniques, we focus on quality craftsmanship, attention to detail and pieces that are truly unique.</p>
+      <div class="inputs" aria-label="Start with any of these">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg>A picture</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z"/></svg>A sketch</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 22h4M12 2a7 7 0 00-4 12.7V17h8v-2.3A7 7 0 0012 2z"/></svg>Just an idea</span>
+      </div>
+    </div>
+    <div class="photos rv" aria-label="Recent work">
+      <figure class="p1"><img src="img/reagan.jpg" alt="Reagan sanding a live-edge tree stump side table outdoors"><figcaption>Sanding by hand</figcaption></figure>
+      <figure class="p2"><img src="img/stump-table.jpg" alt="Dark stained live-edge stump table with a carpenter's square on top"><figcaption>Finished in dark stain</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="make" id="make">
+  <div class="wrap">
+    <div class="head rv">
+      <div><span class="kicker">What we make</span><h2>Made in wood, made for you</h2></div>
+      <p>A few of the things we build. Every piece is made to order, so sizes, wood and finish are up to you.</p>
+    </div>
+    <div class="grid">
+      <article class="card rv"><img src="img/stump-table.jpg" alt="" loading="lazy"><div class="body"><h3>Live-edge and stump pieces</h3><p>Side tables, stools and benches that keep the natural shape of the tree.</p></div></article>
+      <article class="card feature rv">
+        <div class="body">
+          <div>
+            <span class="tag">Outdoor living</span>
+            <h3>Sun loungers and patio pieces</h3>
+            <p>Solid loungers, benches and outdoor tables, sanded smooth and sealed to handle long summer days in the sun.</p>
+          </div>
+          <svg class="lounger" viewBox="0 0 320 170" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="268" cy="34" r="16" stroke-width="4" opacity=".7"/>
+            <path d="M262 8v-4M290 34h6M282 16l4-4M282 52l4 4M240 34h-6M254 16l-4-4" stroke-width="3" opacity=".7"/>
+            <path d="M30 112h170l70-62"/>
+            <path d="M40 112v34M190 112v34M248 70l20 76"/>
+            <path d="M30 124h168"/>
+            <path d="M60 112v-8M90 112v-8M120 112v-8M150 112v-8M180 112v-8" stroke-width="3" opacity=".55"/>
+            <path d="M212 102l46-40" stroke-width="3" opacity=".55"/>
+            <path d="M14 152h292" stroke-width="3" opacity=".4"/>
+          </svg>
+        </div>
+      </article>
+      <article class="card rv"><img src="https://images.unsplash.com/photo-1599619351208-3e6c839d6828?w=900&q=70" alt="" loading="lazy"><div class="body"><h3>Tables</h3><p>Coffee tables, dining tables and desks built to fit your space.</p></div></article>
+      <article class="card rv"><img src="https://images.unsplash.com/photo-1611486212557-88be5ff6f941?w=900&q=70" alt="" loading="lazy"><div class="body"><h3>Side tables and nightstands</h3><p>Small pieces with clean joints and a finish you choose.</p></div></article>
+      <article class="card rv"><img src="https://images.unsplash.com/photo-1595515106969-1ce29566ff1c?w=900&q=70" alt="" loading="lazy"><div class="body"><h3>Shelving and storage</h3><p>Floating shelves, cabinets and units made to measure.</p></div></article>
+      <article class="card idea rv"><div class="body"><div><h3>Something else in mind?</h3><p>If you can picture it, ask. Send a photo or a rough sketch and we will tell you what is possible.</p></div><a class="btn btn-light" href="#plan">Plan your piece <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="process" id="process">
+  <div class="wrap">
+    <span class="kicker rv">How it works</span>
+    <h2 class="rv">From sketch to finished piece</h2>
+    <ol class="plank" style="list-style:none;padding:0;margin:0">
+      <li class="step rv"><div class="knot"><span>1</span></div><h3>Send your idea</h3><p>A photo, a sketch on paper or a short description on WhatsApp. Rough is fine.</p></li>
+      <li class="step rv"><div class="knot"><span>2</span></div><h3>Talk it through</h3><p>We agree on size, wood, finish and price before any cutting starts.</p></li>
+      <li class="step rv"><div class="knot"><span>3</span></div><h3>Built by hand</h3><p>Your piece is cut, shaped, sanded and finished with care, with progress photos along the way.</p></li>
+      <li class="step rv"><div class="knot"><span>4</span></div><h3>Yours to keep</h3><p>Collect it or arrange delivery, and enjoy a piece nobody else has.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="plan" id="plan">
+  <div class="wrap plan-grid">
+    <form id="planner" onsubmit="return false">
+      <span class="kicker">Plan a piece</span>
+      <h2>Tell us what you want built</h2>
+      <p class="intro">Pick a few options and your idea is written up as a WhatsApp message to Reagan. Attach your photo or sketch in the chat.</p>
+      <fieldset>
+        <legend>What are we making?</legend>
+        <div class="chips" data-name="piece">
+          <div class="chip"><input type="radio" name="piece" id="p1" value="Sun lounger" checked><label for="p1">Sun lounger</label></div>
+          <div class="chip"><input type="radio" name="piece" id="p2" value="Stump side table"><label for="p2">Stump side table</label></div>
+          <div class="chip"><input type="radio" name="piece" id="p3" value="Coffee table"><label for="p3">Coffee table</label></div>
+          <div class="chip"><input type="radio" name="piece" id="p4" value="Dining table"><label for="p4">Dining table</label></div>
+          <div class="chip"><input type="radio" name="piece" id="p5" value="Bench"><label for="p5">Bench</label></div>
+          <div class="chip"><input type="radio" name="piece" id="p6" value="Shelving"><label for="p6">Shelving</label></div>
+          <div class="chip"><input type="radio" name="piece" id="p7" value="Something custom"><label for="p7">Something custom</label></div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Finish</legend>
+        <div class="chips">
+          <div class="chip"><input type="radio" name="finish" id="f1" value="Natural oiled" checked><label for="f1"><i class="sw" style="background:#d9b07c"></i>Natural oiled</label></div>
+          <div class="chip"><input type="radio" name="finish" id="f2" value="Honey stain"><label for="f2"><i class="sw" style="background:#b27a3e"></i>Honey stain</label></div>
+          <div class="chip"><input type="radio" name="finish" id="f3" value="Dark walnut stain"><label for="f3"><i class="sw" style="background:#5a3520"></i>Dark walnut</label></div>
+          <div class="chip"><input type="radio" name="finish" id="f4" value="Rustic raw edge"><label for="f4"><i class="sw" style="background:#8a6a4c"></i>Rustic raw edge</label></div>
+          <div class="chip"><input type="radio" name="finish" id="f5" value="Not sure yet"><label for="f5">Not sure yet</label></div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Where will it live?</legend>
+        <div class="chips">
+          <div class="chip"><input type="radio" name="where" id="w1" value="Outdoors" checked><label for="w1">Outdoors</label></div>
+          <div class="chip"><input type="radio" name="where" id="w2" value="Indoors"><label for="w2">Indoors</label></div>
+          <div class="chip"><input type="radio" name="where" id="w3" value="Covered patio"><label for="w3">Covered patio</label></div>
+        </div>
+      </fieldset>
+      <div class="field"><label for="qty">How many?</label><input id="qty" type="number" min="1" max="50" value="2" inputmode="numeric"></div>
+      <div class="field"><label for="notes">Size or other details</label><textarea id="notes" placeholder="For example: adjustable backrest, about 2 m long, wheels on one end"></textarea></div>
+      <div class="field"><label for="nm">Your name</label><input id="nm" type="text" autocomplete="name" placeholder="Your name"></div>
+    </form>
+    <aside class="tagcard" aria-live="polite">
+      <div class="t-top"><b>Order tag</b><img src="img/logo.png" alt=""></div>
+      <dl>
+        <div><dt>Piece</dt><dd id="o-piece">Sun lounger</dd></div>
+        <div><dt>Quantity</dt><dd id="o-qty">2</dd></div>
+        <div><dt>Finish</dt><dd id="o-finish">Natural oiled</dd></div>
+        <div><dt>Where</dt><dd id="o-where">Outdoors</dd></div>
+        <div><dt>Details</dt><dd id="o-notes">To discuss</dd></div>
+        <div><dt>For</dt><dd id="o-name">You</dd></div>
+      </dl>
+      <a class="btn btn-red" id="send" href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.5c-1.7 0-3.3-.5-4.7-1.3l-.3-.2-3.5.9.9-3.4-.2-.4C3.4 15.6 2.9 13.9 2.9 12 2.9 7 7 2.9 12 2.9S21.1 7 21.1 12 17 21.5 12 21.5zm0-20.5C5.9 1 1 5.9 1 12c0 1.9.5 3.8 1.5 5.5L1 23l5.6-1.5C8.2 22.5 10.1 23 12 23c6.1 0 11-4.9 11-11S18.1 1 12 1z"/></svg>
+        Send to Reagan on WhatsApp</a>
+      <small>Opens WhatsApp with your idea written out. Nothing is sent until you press send.</small>
+    </aside>
+  </div>
+</section>
+
+<section class="maker" id="maker">
+  <div class="wrap maker-grid">
+    <div class="maker-photo rv">
+      <img src="img/reagan.jpg" alt="Reagan, owner of Rustic Edge Studios, at work on a wooden stump table">
+      <img class="stamp" src="img/logo.png" alt="">
+    </div>
+    <div class="rv">
+      <span class="kicker">Meet the maker</span>
+      <h2>Hi, I'm Reagan</h2>
+      <p>Rustic Edge Studios is my workshop. I build every piece myself, from the first cut to the last coat of finish, and I talk you through it from start to end.</p>
+      <p>I love working with wood that has character: live edges, knots and grain that tell a story. Whether it is a single side table or a set of loungers for the garden, you get one person who cares about getting it right.</p>
+      <div class="vals">
+        <div><b>Passion</b><span>Every piece made with real care.</span></div>
+        <div><b>Precision</b><span>Measured, fitted and finished properly.</span></div>
+        <div><b>One of a kind</b><span>No two pieces are the same.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="close">
+  <div class="wrap in rv">
+    <h2>Got an idea? Let's build it.</h2>
+    <span class="script">Your design. Our craftsmanship. Your creation.</span>
+    <a class="btn btn-light" href="https://wa.me/27792432253?text=Hi%20Reagan%2C%20I%20have%20an%20idea%20for%20a%20custom%20wooden%20piece." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.5c-1.7 0-3.3-.5-4.7-1.3l-.3-.2-3.5.9.9-3.4-.2-.4C3.4 15.6 2.9 13.9 2.9 12 2.9 7 7 2.9 12 2.9S21.1 7 21.1 12 17 21.5 12 21.5zm0-20.5C5.9 1 1 5.9 1 12c0 1.9.5 3.8 1.5 5.5L1 23l5.6-1.5C8.2 22.5 10.1 23 12 23c6.1 0 11-4.9 11-11S18.1 1 12 1z"/></svg>
+      WhatsApp Reagan</a>
+    <a class="phone" href="tel:+27792432253">or call 079 243 2253</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="#top"><img src="img/logo.png" alt="" width="46" height="46"><b>Rustic <span>Edge</span> Studios</b></a>
+    <span>Custom carpentry and handcrafted wooden creations. Reagan: <a href="tel:+27792432253">079 243 2253</a></span>
+    <span>Some photos are stand-ins for this demo.</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var f=document.getElementById('planner');
+  function val(n){var el=f.querySelector('input[name="'+n+'"]:checked');return el?el.value:''}
+  function set(id,t){document.getElementById(id).textContent=t}
+  function update(){
+    var piece=val('piece'),finish=val('finish'),where=val('where');
+    var qty=Math.max(1,parseInt(document.getElementById('qty').value,10)||1);
+    var notes=document.getElementById('notes').value.trim();
+    var name=document.getElementById('nm').value.trim();
+    set('o-piece',piece);set('o-qty',qty);set('o-finish',finish);set('o-where',where);
+    set('o-notes',notes||'To discuss');set('o-name',name||'You');
+    var msg='Hi Reagan'+(name?', this is '+name:'')+'. I would like a quote from Rustic Edge Studios.\n\n'+
+      'Piece: '+piece+'\nQuantity: '+qty+'\nFinish: '+finish+'\nWhere: '+where+
+      (notes?'\nDetails: '+notes:'')+'\n\nI can send a photo or sketch here.';
+    document.getElementById('send').href='https://wa.me/27792432253?text='+encodeURIComponent(msg);
+  }
+  f.addEventListener('input',update);f.addEventListener('change',update);update();
+
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+    els.forEach(function(e){io.observe(e)});
+  } else els.forEach(function(e){e.classList.add('in')});
+})();
+</script>
+</body>
+</html>
