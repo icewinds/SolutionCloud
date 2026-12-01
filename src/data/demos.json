@@ -267,6 +267,18 @@
           "style": "Workshop job card"
         }
       ]
+    },
+    {
+      "area": "One-offs",
+      "demos": [
+        {
+          "slug": "rustic-edge-studios",
+          "name": "Rustic Edge Studios",
+          "category": "Custom carpentry",
+          "location": "Cape Town",
+          "style": "Warm workshop craft"
+        }
+      ]
     }
   ]
 }
